@@ -47,6 +47,8 @@
 
 `ALTER TABLE db_account.account ADD COLUMN role VARCHAR(255);`
 
++ Update data
+
 `UPDATE db_account.account SET role = 'new_role', email = 'user1@example.com' WHERE username = 'user1';`
 
 
